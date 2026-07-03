@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo! 👋 Saya watasito5-prog
 
-<!--
-**watasito5-prog/watasito5-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer pemula yang sedang dalam perjalanan (watashi = saya, to = journey). Setiap hari adalah petualangan baru.
 
-Here are some ideas to get you started:
+## 🗺️ My Journey
+- Start: Beginner
+- Current: Learning
+- Destination: Mastery
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Progress
+Enjoying every step of the learning process!
+
+*"The journey is the reward"* 🚶
